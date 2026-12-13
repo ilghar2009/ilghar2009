@@ -1,28 +1,33 @@
-# Hi, I'm Ilg 
 
-**Software Developer · Just a Geek**
+<div align="center">
 
-I enjoy building software, exploring how systems work, and turning ideas into practical projects.
+  <h1>Ilghar</h1>
 
-### Tech Stack
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3500&pause=1000&color=9BAA9B&center=true&vCenter=true&width=480&lines=Software+Developer;PHP+%7C+C%2B%2B+%7C+Python+%7C+JavaScript;Always+learning+something+new." alt="Typing SVG" />
 
-- **Backend:** PHP, Laravel, REST APIs
-- **Databases:** MySQL, Redis
-- **Tools & Systems:** Linux, Git, Docker
-- **Also familiar with:** JavaScript, HTML, CSS
+  <br>
 
-### Selected Projects
+  <p>
+    <img src="https://img.shields.io/badge/PHP-555555?style=flat-square&logo=php&logoColor=white" />
+    <img src="https://img.shields.io/badge/C++-555555?style=flat-square&logo=cplusplus&logoColor=white" />
+    <img src="https://img.shields.io/badge/Python-555555?style=flat-square&logo=python&logoColor=white" />
+    <img src="https://img.shields.io/badge/JavaScript-555555?style=flat-square&logo=javascript&logoColor=white" />
+    <img src="https://img.shields.io/badge/Linux-555555?style=flat-square&logo=linux&logoColor=white" />
+  </p>
 
-- **[Art-Web](https://github.com/ilghar2009/Art-Web)** — An art platform for publishing, galleries, and community interaction.
-- **[iChat](https://github.com/ilghar2009/iChat)** — A real-time chat system built with Laravel and Server-Sent Events.
-- **[Mini-LMS](https://github.com/ilghar2009/Mini-LMS)** — A learning management system built with Laravel.
+  <p>
+    <a href="https://github.com/ilghar2009">
+      <img src="https://img.shields.io/badge/GitHub-1C1C1C?style=flat-square&logo=github&logoColor=white" />
+    </a>
+  </p>
 
-### Currently Exploring
+</div>
 
-Go · Linux · Backend Architecture · System Design
+---
 
-Beyond software, I'm interested in mathematics, logic, and understanding the ideas behind the things we build.
+### About
 
-### Connect
+Software developer interested in building applications, exploring technology, and learning computer science.
 
-[LinkedIn](https://linkedin.com/in/MrIlg-ilqar) · [Email](mailto:mrIlg.dev@gmail.com) . [Telgram](https://t.me/lostsoulordead)
+**Currently exploring:** Linux, Computer Architecture & Operating Systems.
+
