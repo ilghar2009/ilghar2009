@@ -6,12 +6,7 @@
 
   <br><br>
 
-  <img src="https://img.shields.io/badge/PHP-303630?style=flat-square&logo=php&logoColor=B8C5AE" />
-  <img src="https://img.shields.io/badge/Laravel-303630?style=flat-square&logo=laravel&logoColor=B8C5AE" />
-  <img src="https://img.shields.io/badge/MySQL-303630?style=flat-square&logo=mysql&logoColor=B8C5AE" />
-  <img src="https://img.shields.io/badge/JavaScript-303630?style=flat-square&logo=javascript&logoColor=B8C5AE" />
-  <img src="https://img.shields.io/badge/Linux-303630?style=flat-square&logo=linux&logoColor=B8C5AE" />
-  <img src="https://js-readme-typing-svg.vercel.app/svg?fontFamily=JetBrains+Mono&fontSize=16&color=A3B18A&width=460&height=50&center=true&verticalAlign=middle&cursorStyle=straight&lines=Software+Developer;Just+a+Geek;Exploring+Computer+Science" />
+  
 </div>
 
 ---
