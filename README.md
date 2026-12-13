@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <h1 style="color:#008000">Ilghar</h1>
+  <h1>Ilghar</h1>
 
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3500&pause=1000&color=9BAA9B&center=true&vCenter=true&width=480&lines=Software+Developer;PHP+%7C+C%2B%2B+%7C+Python+%7C+JavaScript;Always+learning+something+new." alt="Typing SVG" />
 
