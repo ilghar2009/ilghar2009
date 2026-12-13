@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <h1>Ilghar Ebrahimi</h1>
+  <h1>Ilg</h1>
 
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1200&color=A3B18A&center=true&vCenter=true&width=460&lines=Backend+Developer;PHP+%26+Laravel;Exploring+Computer+Science" />
 
