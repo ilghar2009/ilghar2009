@@ -1,33 +1,31 @@
 
 <div align="center">
 
-  <h1>Ilghar</h1>
+  <h1>Ilghar Ebrahimi</h1>
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3500&pause=1000&color=9BAA9B&center=true&vCenter=true&width=480&lines=Software+Developer;PHP+%7C+C%2B%2B+%7C+Python+%7C+JavaScript;Always+learning+something+new." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1200&color=A3B18A&center=true&vCenter=true&width=460&lines=Backend+Developer;PHP+%26+Laravel;Exploring+Computer+Science" />
 
-  <br>
+  <br><br>
 
-  <p>
-    <img src="https://img.shields.io/badge/PHP-555555?style=flat-square&logo=php&logoColor=white" />
-    <img src="https://img.shields.io/badge/C++-555555?style=flat-square&logo=cplusplus&logoColor=white" />
-    <img src="https://img.shields.io/badge/Python-555555?style=flat-square&logo=python&logoColor=white" />
-    <img src="https://img.shields.io/badge/JavaScript-555555?style=flat-square&logo=javascript&logoColor=white" />
-    <img src="https://img.shields.io/badge/Linux-555555?style=flat-square&logo=linux&logoColor=white" />
-  </p>
-
-  <p>
-    <a href="https://github.com/ilghar2009">
-      <img src="https://img.shields.io/badge/GitHub-1C1C1C?style=flat-square&logo=github&logoColor=white" />
-    </a>
-  </p>
+  <img src="https://img.shields.io/badge/PHP-303630?style=flat-square&logo=php&logoColor=B8C5AE" />
+  <img src="https://img.shields.io/badge/Laravel-303630?style=flat-square&logo=laravel&logoColor=B8C5AE" />
+  <img src="https://img.shields.io/badge/MySQL-303630?style=flat-square&logo=mysql&logoColor=B8C5AE" />
+  <img src="https://img.shields.io/badge/JavaScript-303630?style=flat-square&logo=javascript&logoColor=B8C5AE" />
+  <img src="https://img.shields.io/badge/Linux-303630?style=flat-square&logo=linux&logoColor=B8C5AE" />
 
 </div>
 
 ---
 
 ### About
+Backend developer interested in software development and computer science.
 
-Software developer interested in building applications, exploring technology, and learning computer science.
+### Skills
+- **Backend:** PHP, Laravel, REST APIs, JWT
+- **Database:** MySQL, Database Design
+- **Frontend:** HTML, CSS, JavaScript
+- **Tools:** Git, Linux
 
-**Currently exploring:** Linux, Computer Architecture & Operating Systems.
+### Currently Exploring
+`C` · `C++` · `Assembly` · `Digital Logic` · `Computer Architecture` · `Operating Systems`
 
