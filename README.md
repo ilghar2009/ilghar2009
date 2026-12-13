@@ -2,14 +2,16 @@
 
   <h1>Ilg</h1>
 
-<img src="https://img.shields.io/badge/PHP-303630?style=flat-square&logo=php&logoColor=B8C5AE" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1200&color=A3B18A&center=true&vCenter=true&width=460&lines=Software+Developer;Just+a+Geek;Exploring+Computer+Science" />
+
+  <br><br>
+
+  <img src="https://img.shields.io/badge/PHP-303630?style=flat-square&logo=php&logoColor=B8C5AE" />
   <img src="https://img.shields.io/badge/Laravel-303630?style=flat-square&logo=laravel&logoColor=B8C5AE" />
   <img src="https://img.shields.io/badge/MySQL-303630?style=flat-square&logo=mysql&logoColor=B8C5AE" />
   <img src="https://img.shields.io/badge/JavaScript-303630?style=flat-square&logo=javascript&logoColor=B8C5AE" />
   <img src="https://img.shields.io/badge/Linux-303630?style=flat-square&logo=linux&logoColor=B8C5AE" />
-  <br><br>
 
-  
 </div>
 
 ---
